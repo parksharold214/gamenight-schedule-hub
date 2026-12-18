@@ -1,25 +1,24 @@
 # 比赛夜排期与入口搭配记录
 
-记录每个比赛夜的排期思路和入口搭配方案，新来的兄弟照着抄作业即可。表格里的顺序就是实际使用频率。
+记录每个比赛夜的排期思路和入口搭配方案，新来的兄弟照着抄作业即可。每个入口都用真机验过一遍。
 
 ## 入口清单与维护说明
 
 | 常用站 | 为什么留着 |
 |---|---|
-| [天津聚力体育](http://tianjinjulitiyu.cn/) | 手机端排版舒服 |
+| [9球直播](http://9qxxezbj.cn/) | 手机端排版舒服 |
 | [山东新华体育](http://sdxhty.cn/) | 开球提醒好用 |
-| [大众体育](http://dazhongtiyu.cn/) | 世界杯专题全 |
-| [CBA总决赛](http://cbazongjuesai.cn/) | 文字直播刷新及时 |
-| [杨氏综合体育](http://yszhty.cn/) | 中超国足场次全 |
+| [天天体育](http://tiantiantiyua.cn/) | 世界杯专题全 |
+| [今日看直播](http://jrkanzhibob.cn/) | 文字直播刷新及时 |
+| [创博体育直播](http://cbanbvsjlzxmfgk.cn/) | 中超国足场次全 |
 | [山东体育](http://shandongtiyu.cn/) | 凌晨档线路比较稳 |
 | [nba交易](http://nbajiaoyi.cn/) | 解说版本全 |
-| [觅谷直播](http://miguzhiboa.cn/) | 世界杯专题全 |
-| [天津体育](http://tianjintiyu.cn/) | 回放按日期归档 |
-| [南京体育直播](http://nanjingtiyuzhibo.cn/) | 开球提醒好用 |
-| [今日看直播](http://jrkanzhibob.cn/) | 比分页清爽 |
-| [天天体育](http://tiantiantiyua.cn/) | 高峰期不容易挤 |
-| [创博体育直播](http://cbanbvsjlzxmfgk.cn/) | NBA 分区全 |
-| [9球直播](http://9qxxezbj.cn/) | 手机端排版舒服 |
+| [大众体育](http://dazhongtiyu.cn/) | 世界杯专题全 |
+| [天津聚力体育](http://tianjinjulitiyu.cn/) | 回放按日期归档 |
+| [觅谷直播](http://miguzhiboa.cn/) | 开球提醒好用 |
+| [天津体育](http://tianjintiyu.cn/) | 比分页清爽 |
+| [CBA总决赛](http://cbazongjuesai.cn/) | 高峰期不容易挤 |
+| [杨氏综合体育](http://yszhty.cn/) | NBA 分区全 |
 
 ## 怎么用好这份清单
 
