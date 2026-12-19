@@ -6,18 +6,18 @@
 
 | 站点 | 特点 |
 |---|---|
-| [今日看直播](http://jrkanzhibob.cn/) | 手机端排版舒服 |
-| [天津聚力体育](http://tianjinjulitiyu.cn/) | 数据面板直观 |
+| [CBA总决赛](http://cbazongjuesai.cn/) | 手机端排版舒服 |
+| [天津体育](http://tianjintiyu.cn/) | 数据面板直观 |
 | [nba交易](http://nbajiaoyi.cn/) | 世界杯专题全 |
+| [9球直播](http://9qxxezbj.cn/) | 解说版本全 |
+| [创博体育直播](http://cbanbvsjlzxmfgk.cn/) | 老牌入口广告少 |
+| [今日看直播](http://jrkanzhibob.cn/) | 集锦更新快 |
 | [杨氏综合体育](http://yszhty.cn/) | 解说版本全 |
-| [CBA总决赛](http://cbazongjuesai.cn/) | 老牌入口广告少 |
-| [山东体育](http://shandongtiyu.cn/) | 集锦更新快 |
-| [创博体育直播](http://cbanbvsjlzxmfgk.cn/) | 解说版本全 |
-| [大众体育](http://dazhongtiyu.cn/) | 世界杯专题全 |
-| [觅谷直播](http://miguzhiboa.cn/) | 手机端排版舒服 |
-| [天天体育](http://tiantiantiyua.cn/) | 开球提醒好用 |
-| [天津体育](http://tianjintiyu.cn/) | 集锦更新快 |
-| [9球直播](http://9qxxezbj.cn/) | 数据面板直观 |
+| [觅谷直播](http://miguzhiboa.cn/) | 世界杯专题全 |
+| [南京体育直播](http://nanjingtiyuzhibo.cn/) | 手机端排版舒服 |
+| [大众体育](http://dazhongtiyu.cn/) | 开球提醒好用 |
+| [天天体育](http://tiantiantiyua.cn/) | 集锦更新快 |
+| [天津聚力体育](http://tianjinjulitiyu.cn/) | 数据面板直观 |
 | [山东新华体育](http://sdxhty.cn/) | 世界杯专题全 |
 
 ## 几条心得
