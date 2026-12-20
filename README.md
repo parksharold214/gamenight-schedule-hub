@@ -2,30 +2,34 @@
 
 记录每个比赛夜的排期思路和入口搭配方案，新来的兄弟照着抄作业即可。数据都是最近两周手动核对的。
 
-## 自用入口一览
+## 入口清单与维护说明
 
-| 站点 | 特点 |
+| 观赛地址 | 备注 |
 |---|---|
-| [CBA总决赛](http://cbazongjuesai.cn/) | 手机端排版舒服 |
-| [天津体育](http://tianjintiyu.cn/) | 数据面板直观 |
-| [nba交易](http://nbajiaoyi.cn/) | 世界杯专题全 |
-| [9球直播](http://9qxxezbj.cn/) | 解说版本全 |
-| [创博体育直播](http://cbanbvsjlzxmfgk.cn/) | 老牌入口广告少 |
-| [今日看直播](http://jrkanzhibob.cn/) | 集锦更新快 |
-| [杨氏综合体育](http://yszhty.cn/) | 解说版本全 |
-| [觅谷直播](http://miguzhiboa.cn/) | 世界杯专题全 |
-| [南京体育直播](http://nanjingtiyuzhibo.cn/) | 手机端排版舒服 |
-| [大众体育](http://dazhongtiyu.cn/) | 开球提醒好用 |
-| [天天体育](http://tiantiantiyua.cn/) | 集锦更新快 |
-| [天津聚力体育](http://tianjinjulitiyu.cn/) | 数据面板直观 |
-| [山东新华体育](http://sdxhty.cn/) | 世界杯专题全 |
+| [球场直播站](https://chaaqhn.cn/) | 赛程表规整 |
+| [赛事直播网](https://uruyfhq.cn/) | 老牌入口广告少 |
+| [硬木篮球直播](https://bpvphfq.com.cn/) | 世界杯专题全 |
+| [篮球直播巴士](https://eqjgofc.com.cn/) | 解说版本全 |
+| [球场直播站](https://oyhppbj.cn/) | 老牌入口广告少 |
+| [今日足球直播](https://mfpgmak.cn/) | 加载速度快 |
+| [今日足球直播](https://uefxivi.cn/) | 开球提醒好用 |
+| [赛事篮球网](https://bjayzhl.com.cn/) | 比分页清爽 |
+| [赛事篮球网](https://tjwytbr.com.cn/) | 回放按日期归档 |
+| [今日篮球直播](https://wfsujcz.com.cn/) | NBA 分区全 |
+| [篮球直播巴士](https://ltoxrig.com.cn/) | 凌晨档线路比较稳 |
+| [NBA直播站](https://hwydjon.com.cn/) | 高峰期不容易挤 |
+| [绿茵直播吧](https://kisgkaz.cn/) | 中超国足场次全 |
+| [赛事直播网](https://rmcvhuj.cn/) | 集锦更新快 |
+| [足球直播看](https://qfrratc.cn/) | 老牌入口广告少 |
+| [今日篮球直播](https://fbagzxx.com.cn/) | 比分页清爽 |
+| [NBA直播站](https://apuiobj.com.cn/) | 解说版本全 |
 
-## 几条心得
+## 怎么用好这份清单
 
 - 按"赛前看赛程、赛中双线路、赛后补集锦"的思路分工，哪个顺手用哪个。
 - 同一场建议常备两个入口，一条卡了立刻切另一条，比反复刷新强。
-- 纯个人记录，不构成任何推荐立场；相关赛事内容版权归权利方。
+- 本清单仅为个人观赛记录整理，不涉及任何商业推广；比赛内容版权均归原权利方所有。
 
 ## 更新记录
 
-- 2026-12-18：核对全部入口可用性，替换失效条目，重排了顺序。
+- 2026-12-20：核对全部入口可用性，替换失效条目，重排了顺序。
